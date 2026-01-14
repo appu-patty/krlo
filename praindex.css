@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.top-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between; 
+    padding: 20px 20px;
+    
+    background-color: rgb(17, 0, 3);
+}
+ .search-box {
+    display:flex;
+    align-items:center;
+    width: 50%;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #222;
+    border-radius: 30px 0 0 30px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 16px;
+    border: 2px solid #222;
+    border-left: none;
+    border-radius: 0 30px;
+    background-color: orange;
+    cursor: pointer;
+}
+.top-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}   
+.whole-under-search{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: rgb(183, 177, 177);
+    border-bottom: 1px solid #400202;
+    padding: 0px 50px 0px 50px;
+}
+.firstcontainer{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+.firstcontainer::-webkit-scrollbar {
+  display: none;
+}
+
+.card1 {
+  min-width: 290px;
+  height: 305px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card1:hover {
+  transform: scale(1.05);
+}
+
+#firstimage1{
+  background-image: url("https://i.etsystatic.com/31644464/r/il/a097fd/7458635295/il_765x1020.7458635295_5w8y.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+#secondimage1{
+  background-image: url("https://i.etsystatic.com/58555902/r/il/70aeb7/7360228912/il_765x1020.7360228912_tas1.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+#thirdimage1{
+  background-image: url("https://i.etsystatic.com/51560925/r/il/106512/6568734199/il_765x1020.6568734199_grah.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+#fourthimage1{
+  background-image: url("https://i.etsystatic.com/17408244/r/il/8ce9ef/7566148861/il_765x1020.7566148861_ph0z.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+#fifthimage1{
+  background-image: url("https://i.etsystatic.com/6991498/r/il/7639bb/7467504929/il_765x1020.7467504929_pwiy.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+#sixthimage1{
+  background-image:url("https://i.etsystatic.com/61881814/r/il/075372/7302146680/il_765x1020.7302146680_70dd.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+.secondcontainer{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+.secondcontainer::-webkit-scrollbar {
+  display: none;
+}
+.card2 {
+  min-width: 290px;
+  height: 305px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card2:hover {
+  transform: scale(1.05);
+}
+
+#firstimage2{
+  background-image: url("https://i.etsystatic.com/47267504/r/il/50e750/6152780336/il_800x800.6152780336_tcot.jpg");
+}
+#secondimage2{
+  background-image:url("https://i.etsystatic.com/61592639/r/il/f33049/7244639375/il_800x800.7244639375_o9nl.jpg")
+}
+#thirdimage2{
+ background-image: url("https://i.etsystatic.com/50201875/r/il/a3d2f6/6796150247/il_800x800.6796150247_gzbt.jpg");
+}
+#fourthimage2{
+  background-image: url("https://i.etsystatic.com/50201875/r/il/01e91a/6755982423/il_800x800.6755982423_ogs5.jpg");
+}
+#fifthimage2{
+  background-image: url("https://i.etsystatic.com/41336301/r/il/113821/7172901772/il_800x800.7172901772_p28m.jpg");
+}
+#sixthimage2{
+  background-image: url("https://i.etsystatic.com/32051803/r/il/01fc22/6954094932/il_800x800.6954094932_4uca.jpg");
+}
+#seventhimage2{
+  background-image: url("https://i.etsystatic.com/62606284/r/il/4fca2a/7350289678/il_800x800.7350289678_szgv.jpg");
+}
+#eighthimage2{
+  background-image: url("https://i.etsystatic.com/61026264/r/il/cf1118/7144562820/il_800x800.7144562820_mrnt.jpg");
+}
+#ninthimage2{
+background-image: url("https://i.etsystatic.com/47988314/r/il/e0ba57/6418523324/il_800x800.6418523324_m8vy.jpg");
+}
+#tenthimage2{
+  background-image: url("https://i.etsystatic.com/32310201/r/il/742fed/6826663332/il_800x800.6826663332_f4l5.jpg");
+}
